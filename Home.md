@@ -5,7 +5,7 @@ Welcome to the Shaik Basheed wiki!
 
 Shaik Basheed established a production company named **[SBK Films Corporation](https://shaikbasheed.wordpress.com/)**. SBK Films was incorporated in the year 2006, headed by Shaik Basheed. SBK Films Corporation became an eminent production company in South Films Market. The first film  project of SBK Films was "ALLARE ALLARI"(2007), which received critical acclaim for portraying modern youth. Shaik Basheed is a Businessman, Industrialist,  and Chairman of SBD GROUP.
 
-As an Actor:- Shaik Basheed acted in a Kannada film "BENKI BIRUGALI" in the year 2013 produced under SBK Films. He also made a special Appearance for a song in his film "RAMDEV" (2010). Later he performed lead actor in the film "EVADRA HERO" in the year 2015, which is produced under SBK Films & earned good business in the market. He also made "SatyamevaJayetay" (2008). He went on to make the commercially successful "Chandramukhi" (2009). In the year 2014, he directed and produced "FIRE".
+As an Actor:- Shaik Basheed acted in a Kannada film "**BENKI BIRUGALI**" in the year 2013 produced under SBK Films. He also made a special Appearance for a song in his film "**RAMDEV**" (2010). Later he performed lead actor in the film "**EVADRA HERO**" in the year 2015, which is produced under SBK Films & earned good business in the market. He also made "**SatyamevaJayetay**" (2008). He went on to make the commercially successful "**Chandramukhi**" (2009). In the year 2014, he directed and produced "FIRE".
 
 List of Movies:
 Year	Title	Director and Prodcer
